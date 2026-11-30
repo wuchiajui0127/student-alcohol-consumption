@@ -1,0 +1,154 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows from student-mat.csv / student-por.csv, standing in for the imported datasets */
+4          data studentmath;
+5              infile datalines dsd truncover;
+6              input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+7              datalines;
+38         ;
+39         run;
+NOTE: DATA WORK.STUDENTMATH
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTMATH has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         data studentpor;
+42             infile datalines dsd truncover;
+43             input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+44             datalines;
+75         ;
+76         run;
+NOTE: DATA WORK.STUDENTPOR
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTPOR has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+77
+78         data student;
+79         	set studentmath studentpor;
+80         run;
+NOTE: DATA WORK.STUDENT
+
+
+NOTE: There were 30 observations read from the data set WORK.STUDENTMATH.
+NOTE: There were 30 observations read from the data set WORK.STUDENTPOR.
+NOTE: The data set WORK.STUDENT has 60 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+81
+82         run;
+83         proc print data=student;
+84         run;
+NOTE: PROC PRINT data=WORK.STUDENT
+
+NOTE: PROC PRINT completed: 60 observations printed, 33 variables
+85
+86         /*job & edu*/
+87         proc tabulate data=student;
+88         	class mjob fjob medu fedu;
+89         	table medu , mjob n;
+90         run;
+NOTE: PROC TABULATE
+91
+92         proc freq data=student;
+93         	table fjob*fedu/chisq;
+94         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+95         /*guardian*/
+96         proc sort data=student;
+97         	by guardian;
+98         run;
+NOTE: PROC SORT data=WORK.STUDENT
+
+NOTE: There were 60 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.STUDENT has 60 observations and 33 variables.
+NOTE: PROC SORT statement used.
+99         data guard_f;
+100        	set student;
+101        	if guardian^="father" then  delete;
+102        run;
+NOTE: DATA WORK.GUARD_F
+
+
+NOTE: There were 60 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.GUARD_F has 16 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+103        proc freq data=guard_f;
+104        	table fedu*studytime/chisq;
+105        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+106        proc freq data=guard_f;
+107        	table medu*studytime/chisq;
+108        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+109        data guard_m;
+110        	set student;
+111        	if guardian^="mother" then  delete;
+112        run;
+NOTE: DATA WORK.GUARD_M
+
+
+NOTE: There were 60 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.GUARD_M has 43 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+113        proc freq data=guard_m;
+114        	table medu*studytime/chisq;
+115        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+116        proc freq data=guard_m;
+117        	table fedu*studytime/chisq;
+118        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+119        data guard_o;
+120        	set student;
+121        	if guardian^="other" then  delete;
+122        run;
+NOTE: DATA WORK.GUARD_O
+
+
+NOTE: There were 60 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.GUARD_O has 1 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+123        proc freq data=guard_o;
+124        	table medu*studytime/chisq;
+125        run;
+NOTE: PROC FREQ
+NOTE: No statistics are computed for Medu * studytime because Medu has fewer than 2 nonmissing levels.
+NOTE: PROC FREQ statement used.
+126        proc freq data=guard_o;
+127        	table fedu*studytime/chisq;
+128        run;
+NOTE: PROC FREQ
+NOTE: No statistics are computed for Fedu * studytime because Fedu has fewer than 2 nonmissing levels.
+NOTE: PROC FREQ statement used.
+129
+130        proc freq data=student;
+131        	table medu*studytime/chisq;
+132        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+133        proc freq data=student;
+134        	table fedu*studytime/chisq;
+135        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_studytime_ttest_anova",
+  "source_file": "project.sas",
+  "source_lines": "61-122",
+  "source_blob_sha": "352bab16038ce6c8b2d48d7d6c2a498a8916b673",
+  "source_commit": "7034f5cfaff73acbdf3e0dae039c37b09f755afa",
+  "notes": "Lines 61-122 of project.sas copied unchanged (studytime vs internet/failures/higher/absences/goout: FREQ chisq, TTEST, ANOVA with Tukey). Data from autoexec.sas sample rows."
+}

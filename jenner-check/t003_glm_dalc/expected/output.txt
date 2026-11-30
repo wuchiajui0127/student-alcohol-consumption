@@ -1,0 +1,59 @@
+                                                   The Jenner System               03:21 Monday, November 30, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              sex              2  F M     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                                Dependent Variable: Dalc                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     11.80412871   1.96735478      3.34    0.0072
+                       Error                  53     31.17920463   0.58828688                    
+                       Corrected Total        59     42.98333333                                 
+
+                                        R-Square  Coeff Var  Root MSE  Dalc Mean
+                                        --------  ---------  --------  ---------
+                                        0.274621   50.57134  0.766999   1.516667
+
+                            Source          DF   Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  ----------  -----------  --------  --------
+                            sex              1  4.48047619   4.48047619      7.62    0.0079
+                            age              1  4.93523847   4.93523847      8.39    0.0055
+                            famrel           1  0.00898030   0.00898030      0.02    0.9021
+                            goout            1  1.63941596   1.63941596      2.79    0.1009
+                            absences         1  0.14632404   0.14632404      0.25    0.6200
+                            Gavg             1  0.59369374   0.59369374      1.01    0.3197
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            sex              1   3.81168248   3.81168248      6.48    0.0139
+                            age              1   2.64850747   2.64850747      4.50    0.0385
+                            famrel           1   0.07507653   0.07507653      0.13    0.7223
+                            goout            1   1.74626151   1.74626151      2.97    0.0907
+                            absences         1   0.16429595   0.16429595      0.28    0.5994
+                            Gavg             1   0.59369374   0.59369374      1.01    0.3197
+
+                                                  Parameter Estimates                     
+
+                             Parameter        Estimate  Standard Error   t Value  Pr > |t|
+                             ---------  --------------  --------------  --------  --------
+                             Intercept  -0.891441023 B      1.40224831     -0.64    0.5277
+                             sex F      -0.516690560 B      0.20298631     -2.55    0.0139
+                             sex M       0.000000000 B               .         .         .
+                             age         0.163006120        0.07682417      2.12    0.0385
+                             famrel     -0.044426297        0.12436054     -0.36    0.7223
+                             goout       0.151669146        0.08803131      1.72    0.0907
+                             absences    0.012179254        0.02304633      0.53    0.5994
+                             Gavg       -0.028065007        0.02793692     -1.00    0.3197
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+

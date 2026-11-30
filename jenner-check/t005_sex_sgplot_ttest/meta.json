@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_sex_sgplot_ttest",
+  "source_file": "project_new.sas",
+  "source_lines": "7-17",
+  "source_blob_sha": "e8549161d91811f8d854da7ee7e1c8f700019674",
+  "source_commit": "7034f5cfaff73acbdf3e0dae039c37b09f755afa",
+  "notes": "Lines 7-17 of project_new.sas copied unchanged (VBAR/HBOX by sex, TTEST of g3 by sex). autoexec.sas supplies sample rows."
+}

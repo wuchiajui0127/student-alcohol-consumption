@@ -1,0 +1,70 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows from student-mat.csv / student-por.csv, standing in for the imported datasets */
+4          data studentmath;
+5              infile datalines dsd truncover;
+6              input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+7              datalines;
+38         ;
+39         run;
+NOTE: DATA WORK.STUDENTMATH
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTMATH has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         data studentpor;
+42             infile datalines dsd truncover;
+43             input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+44             datalines;
+75         ;
+76         run;
+NOTE: DATA WORK.STUDENTPOR
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTPOR has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+77
+78         data student;
+79         	set studentmath studentpor;
+80         run;
+NOTE: DATA WORK.STUDENT
+
+
+NOTE: There were 30 observations read from the data set WORK.STUDENTMATH.
+NOTE: There were 30 observations read from the data set WORK.STUDENTPOR.
+NOTE: The data set WORK.STUDENT has 60 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+81         data student;
+82         	set student;
+83         	Gavg=round((g1+g2+g3)/3,0.01);
+84         run;
+NOTE: DATA WORK.STUDENT
+
+
+NOTE: There were 60 observations read from the data set WORK.STUDENT.
+NOTE: The data set WORK.STUDENT has 60 observations and 34 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+85
+86         proc glm data=student plots=all;
+87         	class sex;
+88         	model dalc=sex age famrel goout absences gavg/solution;
+89         run;
+90         /*rsq=0.1763*/
+NOTE: PROC GLM data=WORK.STUDENT
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS plot written: ./ods_output/glm_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/glm_residualplots.svg

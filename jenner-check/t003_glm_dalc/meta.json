@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_glm_dalc",
+  "source_file": "project.sas",
+  "source_lines": "253-257",
+  "source_blob_sha": "352bab16038ce6c8b2d48d7d6c2a498a8916b673",
+  "source_commit": "7034f5cfaff73acbdf3e0dae039c37b09f755afa",
+  "notes": "Lines 253-257 of project.sas copied unchanged (PROC GLM of Dalc on sex, age, famrel, goout, absences, Gavg). autoexec.sas supplies sample rows and the Gavg step from project.sas."
+}
