@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_sqrt_transform_glm",
+  "source_file": "project.sas",
+  "source_lines": "295-316",
+  "source_blob_sha": "352bab16038ce6c8b2d48d7d6c2a498a8916b673",
+  "source_commit": "7034f5cfaff73acbdf3e0dae039c37b09f755afa",
+  "notes": "Lines 295-316 of project.sas copied unchanged (square-root transforms and the two PROC GLM fits). autoexec.sas supplies sample rows and the Gavg step from project.sas."
+}

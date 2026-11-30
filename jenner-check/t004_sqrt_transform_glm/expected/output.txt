@@ -1,0 +1,110 @@
+                                                   The Jenner System               03:21 Monday, November 30, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              sex              2  F M     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                                Dependent Variable: Dalc                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     11.44086430   1.90681072      3.20    0.0093
+                       Error                  53     31.54246903   0.59514093                    
+                       Corrected Total        59     42.98333333                                 
+
+                                        R-Square  Coeff Var  Root MSE  Dalc Mean
+                                        --------  ---------  --------  ---------
+                                        0.266170   50.86508  0.771454   1.516667
+
+                           Source             DF   Type I SS  Mean Square   F Value    Pr > F
+                           -----------  --------  ----------  -----------  --------  --------
+                           sex                 1  4.48047619   4.48047619      7.53    0.0083
+                           sqrage              1  4.66782399   4.66782399      7.84    0.0071
+                           sqrfamrel           1  0.01573429   0.01573429      0.03    0.8715
+                           sqrgoout            1  1.59583715   1.59583715      2.68    0.1074
+                           sqrabsences         1  0.11308079   0.11308079      0.19    0.6647
+                           sqrgavg             1  0.56791189   0.56791189      0.95    0.3331
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          sex                 1   3.77271007   3.77271007      6.34    0.0149
+                          sqrage              1   2.49538063   2.49538063      4.19    0.0456
+                          sqrfamrel           1   0.09870387   0.09870387      0.17    0.6855
+                          sqrgoout            1   1.69478998   1.69478998      2.85    0.0974
+                          sqrabsences         1   0.15871401   0.15871401      0.27    0.6077
+                          sqrgavg             1   0.56791189   0.56791189      0.95    0.3331
+
+                                                  Parameter Estimates                      
+
+                            Parameter          Estimate  Standard Error   t Value  Pr > |t|
+                            -----------  --------------  --------------  --------  --------
+                            Intercept    -3.477836407 B      2.81564300     -1.24    0.2222
+                            sex F        -0.514888917 B      0.20450161     -2.52    0.0149
+                            sex M         0.000000000 B               .         .         .
+                            sqrage        1.304105333        0.63687497      2.05    0.0456
+                            sqrfamrel    -0.186300593        0.45746413     -0.41    0.6855
+                            sqrgoout      0.503841111        0.29856959      1.69    0.0974
+                            sqrabsences   0.042613304        0.08251777      0.52    0.6077
+                            sqrgavg      -0.168986985        0.17299067     -0.98    0.3331
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              sex              2  F M     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                                Dependent Variable: Dalc                         
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   5     14.16760259   2.83352052      5.31    0.0005
+                       Error                  54     28.81573074   0.53362464                    
+                       Corrected Total        59     42.98333333                                 
+
+                                        R-Square  Coeff Var  Root MSE  Dalc Mean
+                                        --------  ---------  --------  ---------
+                                        0.329607   48.16458  0.730496   1.516667
+
+                       Source                    DF   Type I SS  Mean Square   F Value    Pr > F
+                       ------------------  --------  ----------  -----------  --------  --------
+                       sex*sqrgoout               2  8.52447883   4.26223942      7.99    0.0009
+                       sqrage*sqrgoout            1  4.48740279   4.48740279      8.41    0.0054
+                       sqrage*sqrabsences         1  0.11185198   0.11185198      0.21    0.6489
+                       sqrfamrel*sqrgavg          1  1.04386900   1.04386900      1.96    0.1676
+
+                       Source                    DF  Type III SS  Mean Square   F Value    Pr > F
+                       ------------------  --------  -----------  -----------  --------  --------
+                       sex*sqrgoout               2   7.51941948   3.75970974      7.05    0.0019
+                       sqrage*sqrgoout            1   3.01170304   3.01170304      5.64    0.0211
+                       sqrage*sqrabsences         1   0.07442160   0.07442160      0.14    0.7103
+                       sqrfamrel*sqrgavg          1   1.04386900   1.04386900      1.96    0.1676
+
+                                                  Parameter Estimates                         
+
+                          Parameter               Estimate  Standard Error   t Value  Pr > |t|
+                          ------------------  ------------  --------------  --------  --------
+                          Intercept            1.234214953      0.59386202      2.08    0.0424
+                          sex*sqrgoout F      -2.910341897      1.45520152     -2.00    0.0505
+                          sex*sqrgoout M      -2.541564929      1.45291996     -1.75    0.0859
+                          sqrage*sqrgoout      0.799963194      0.33673005      2.38    0.0211
+                          sqrage*sqrabsences   0.007073486      0.01894096      0.37    0.7103
+                          sqrfamrel*sqrgavg   -0.093212381      0.06664515     -1.40    0.1676
+

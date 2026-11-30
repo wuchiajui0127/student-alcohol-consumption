@@ -1,0 +1,147 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows from student-mat.csv / student-por.csv, standing in for the imported datasets */
+4          data studentmath;
+5              infile datalines dsd truncover;
+6              input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+7              datalines;
+38         ;
+39         run;
+NOTE: DATA WORK.STUDENTMATH
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTMATH has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+40
+41         data studentpor;
+42             infile datalines dsd truncover;
+43             input school $ sex $ age address $ famsize $ Pstatus $ Medu Fedu Mjob $ Fjob $ reason $ guardian $ traveltime studytime failures schoolsup $ famsup $ paid $ activities $ nursery $ higher $ internet $ romantic $ famrel freetime goout Dalc Walc health absences G1 G2 G3;
+44             datalines;
+75         ;
+76         run;
+NOTE: DATA WORK.STUDENTPOR
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: The data set WORK.STUDENTPOR has 30 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+77
+78         data student;
+79         	set studentmath studentpor;
+80         run;
+NOTE: DATA WORK.STUDENT
+
+
+NOTE: There were 30 observations read from the data set WORK.STUDENTMATH.
+NOTE: There were 30 observations read from the data set WORK.STUDENTPOR.
+NOTE: The data set WORK.STUDENT has 60 observations and 33 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+81
+82         /*internet & studytime*/
+83         proc freq data=student;
+84         	table internet*studytime/chisq;
+85         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+86         proc ttest data=student;
+87         	var studytime;
+88         	class internet;
+89         run;
+NOTE: PROC TTEST data=WORK.STUDENT
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+90         /*studytime & failures*/
+91         proc freq data=student;
+92         	table studytime*failures/chisq;
+93         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+94         proc anova data=student;
+95         	class failures;
+96         	model studytime=failures;
+97         	means failures/ tukey;
+98         run;
+99         /*studytime & higher*/
+100        proc freq data=student;
+NOTE: PROC ANOVA data=WORK.STUDENT
+
+101        	table higher*studytime/chisq;
+102        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+103        proc ttest data=student;
+104        	var studytime;
+105        	class higher;
+106        run;
+NOTE: PROC TTEST data=WORK.STUDENT
+
+NOTE: ODS plot written: ./ods_output/ttest_summarypanel1.svg
+NOTE: ODS plot written: ./ods_output/ttest_qqplot1.svg
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+107        /*fqilures & absences*/
+108        proc freq data=student;
+109        	table absences*failures/chisq;
+110        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+111        proc anova data=student;
+112        	class failures;
+113        	model absences=failures;
+114        	means failures/tukey;
+115        run;
+116        /* freetime & goout*/
+117        proc freq data=student;
+NOTE: PROC ANOVA data=WORK.STUDENT
+
+118        	table freetime*goout/chisq;
+119        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+120        proc anova data=student;
+121        	class freetime;
+122        	model goout=freetime;
+123        	means freetime/tukey;
+124        run;
+125        /*goout & absences*/
+126        proc freq data=student;
+NOTE: PROC ANOVA data=WORK.STUDENT
+
+127        	table goout*absences/chisq;
+128        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+129        proc anova data=student;
+130        	class goout;
+131        	model absences=goout;
+132        	means goout/tukey;
+133        run;
+134        /*goout & dalc*/
+135        proc freq data=student;
+NOTE: PROC ANOVA data=WORK.STUDENT
+
+136        	table goout*dalc/chisq;
+137        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+138        proc anova data=student;
+139        	class goout;
+140        	model dalc=goout;
+141        	means goout/tukey;
+142        run;
+143        /*goout & walc*/
+NOTE: PROC ANOVA data=WORK.STUDENT
+
+NOTE: ODS plot written: ./ods_output/anova_boxplot.svg
+NOTE: ODS plot written: ./ods_output/anova_diagnostics.svg

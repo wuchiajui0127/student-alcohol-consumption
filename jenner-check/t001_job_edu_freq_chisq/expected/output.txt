@@ -1,0 +1,506 @@
+                                                   The Jenner System               03:21 Monday, November 30, 2026     1
+
+                                                          t                  a
+                                                          r s    s           c
+                                                     g    a t f  c           t           i   r    f          a
+            a  f  P                                  u    v u a  h           i   n       n   o    r          b
+    s       d  a  s                          r       a    e d i  o   f       v   u   h   t   m  f e       h  s
+    c       d  m  t                          e       r    l y l  o   a       i   r   i   e   a  a e g     e  e
+    h       r  s  a M F    M        F        a       d    t t u  l   m   p   t   s   g   r   n  m t o D W a  n
+  O o  s  a e  i  t e e    j        j        s       i    i i r  s   s   a   i   e   h   n   t  r i o a a l  c
+  b o  e  g s  z  u d d    o        o        o       a    m m e  u   u   i   e   r   e   e   i  e m u l l t  e  G  G  G
+  s l  x  e s  e  s u u    b        b        n       n    e e s  p   p   d   s   y   r   t   c  l e t c c h  s  1  2  3
+
+  1 GP F 18 U GT3 A 4 4 at_home  teacher  course   mother 2 2 0 yes no  no  no  yes yes no  no  4 3 4 1 1 3  6  5  6  6
+  2 GP M 15 U GT3 T 4 3 teacher  other    course   mother 2 2 0 no  yes yes no  yes yes yes no  5 4 3 1 2 3  2 10 10 11
+  3 GP M 15 U GT3 T 2 2 other    other    home     mother 1 1 0 no  yes yes no  yes yes yes no  4 2 2 1 2 5  2 12 12 11
+  4 GP F 15 R GT3 T 2 2 at_home  other    reputati mother 1 1 0 yes yes yes yes yes yes no  no  4 3 1 1 1 2  8 14 13 13
+  5 GP M 15 U LE3 A 4 2 health   health   other    father 2 1 1 no  no  no  no  yes yes no  no  5 5 5 3 4 5  6 11 11 10
+  6 GP F 16 U LE3 T 4 3 teacher  services course   mother 3 2 0 no  yes no  yes yes yes yes no  5 4 3 1 2 1  2 16 15 15
+  7 GP M 17 U GT3 T 2 1 other    other    home     mother 2 1 3 yes yes no  yes yes no  yes no  4 5 1 1 1 3  2  8  8 10
+  8 GP F 15 U GT3 T 4 3 services other    reputati mother 1 1 0 no  no  yes yes yes yes yes no  4 5 5 1 3 1  4 16 17 18
+  9 GP M 15 U GT3 A 3 4 services other    course   mother 1 2 0 no  yes yes yes yes yes yes no  5 4 4 1 1 1  0 16 18 18
+ 10 GP M 16 U GT3 T 3 3 other    services home     father 2 1 0 no  no  no  yes yes yes yes no  5 4 2 1 1 5  0 13 14 13
+ 11 GP F 15 R GT3 T 3 4 services teacher  course   father 2 3 2 no  yes no  no  yes yes yes yes 4 2 2 2 2 5  0 12  0  0
+ 12 GP F 16 U LE3 T 1 1 at_home  at_home  course   mother 1 1 0 no  no  no  no  yes yes yes no  3 4 4 3 3 1  2 14 14 13
+ 13 GP M 17 R LE3 T 1 2 other    other    reputati mother 1 1 0 no  no  no  no  yes yes no  no  2 2 2 3 3 5  8 16 12 13
+ 14 GP F 16 U GT3 T 4 4 health   health   reputati mother 1 2 0 no  yes yes no  yes yes yes yes 4 4 2 1 1 3  0 14 14 14
+ 15 GP F 17 U GT3 T 2 4 services services reputati father 1 2 0 no  yes no  yes yes yes no  no  5 4 2 2 3 5  0 16 17 17
+ 16 GP F 17 U LE3 T 2 4 services services course   father 1 2 0 no  no  no  yes yes yes yes yes 4 3 2 1 1 5  0 14 15 15
+ 17 GP F 16 U GT3 T 1 1 at_home  other    home     mother 2 1 0 no  yes yes no  yes yes no  no  4 3 2 1 4 5  6  9  9 10
+ 18 GP F 17 U GT3 T 1 1 at_home  other    reputati mother 1 3 1 no  yes no  yes yes yes no  yes 4 3 4 1 1 5  0  6  5  0
+ 19 GP M 16 U LE3 T 1 1 other    other    home     mother 2 2 0 no  yes yes no  yes yes yes no  3 4 2 1 1 5 18  9  7  6
+ 20 GP M 22 U GT3 T 3 1 services services other    mother 1 1 3 no  no  no  no  no  no  yes yes 5 4 5 5 5 1 16  6  8  8
+ 21 GP F 18 U GT3 T 4 3 services other    home     father 1 2 0 no  yes yes no  yes yes yes yes 3 1 2 1 3 2 21 17 18 18
+ 22 GP M 17 R GT3 T 1 2 at_home  at_home  home     mother 1 2 0 no  yes yes yes no  yes no  yes 3 5 2 2 2 1  2 15 14 14
+ 23 GP F 18 U GT3 T 2 2 at_home  at_home  other    mother 1 3 0 no  yes yes no  yes yes yes no  4 3 3 1 2 2  5 18 18 19
+ 24 GP M 18 U LE3 T 4 4 teacher  teacher  home     mother 1 1 0 no  yes yes no  yes yes yes yes 1 4 2 2 2 1  5 16 15 16
+ 25 GP M 19 U GT3 T 1 2 other    services course   other  1 2 1 no  no  no  no  no  yes yes no  4 5 2 2 2 4  3 13 11 11
+ 26 GP M 18 U GT3 T 4 4 other    other    course   mother 1 3 0 no  no  no  yes yes yes yes no  4 3 3 2 2 3  3  9 12 11
+ 27 GP F 18 U LE3 T 3 3 services services home     mother 1 4 0 no  yes no  no  yes yes yes no  5 3 3 1 1 1  7 16 15 17
+ 28 MS M 17 U GT3 T 3 3 health   other    course   mother 2 2 0 no  yes yes no  yes yes yes no  4 5 4 2 3 3  2 13 13 13
+ 29 MS F 17 R GT3 T 1 2 other    services course   father 2 2 0 no  no  no  no  no  yes no  no  3 2 2 1 2 3  0 12 11 12
+ 30 MS F 18 R LE3 T 4 4 teacher  services course   mother 1 2 0 no  no  yes yes yes yes yes no  5 4 3 3 4 2  4  8  9 10
+ 31 GP F 18 U GT3 A 4 4 at_home  teacher  course   mother 2 2 0 yes no  no  no  yes yes no  no  4 3 4 1 1 3  4  0 11 11
+ 32 GP M 15 U GT3 T 4 4 health   health   other    father 1 1 0 no  yes yes no  yes yes yes no  5 4 2 1 1 5  0 11 12 12
+ 33 GP M 15 U GT3 T 4 4 services teacher  course   father 1 2 0 no  yes no  yes yes yes yes no  4 3 3 1 1 5  0 14 15 15
+ 34 GP F 16 U GT3 T 4 3 teacher  health   home     mother 1 3 0 yes yes no  yes yes yes yes no  3 4 4 2 4 4  0 14 13 13
+ 35 GP F 15 U GT3 T 1 1 other    other    home     father 1 2 0 no  yes no  yes no  yes yes no  4 3 2 2 3 4  2 13 12 12
+ 36 GP F 15 U GT3 A 3 3 other    health   reputati father 1 4 0 yes no  no  no  yes yes no  no  4 3 3 1 1 4 10 10 10 10
+ 37 GP F 15 U LE3 A 3 4 other    other    home     mother 1 2 0 yes no  no  yes yes yes yes yes 5 3 2 1 1 1  0 10 11 11
+ 38 GP F 15 U GT3 T 4 4 teacher  teacher  course   mother 2 1 0 no  no  no  yes yes yes yes no  4 3 2 1 1 5  6 13 14 14
+ 39 GP M 15 R GT3 T 2 3 at_home  services course   mother 1 2 0 yes no  yes yes yes yes no  no  4 4 4 1 1 1  0  7  8  8
+ 40 GP M 17 U LE3 T 4 3 teacher  other    course   mother 2 2 0 no  no  no  yes yes yes yes no  4 4 4 4 4 4  0 10 11 11
+ 41 GP M 17 U GT3 T 4 4 services teacher  home     mother 1 1 0 no  no  no  no  yes yes yes no  5 2 3 1 2 5  4 13 13 14
+ 42 GP M 18 U LE3 T 3 3 services health   home     father 1 2 0 no  yes no  no  yes yes yes no  3 2 4 2 4 4 10 10 10 10
+ 43 GP F 16 U GT3 A 4 1 other    other    home     mother 1 2 0 no  no  no  yes yes yes yes yes 5 3 3 1 2 5  0 14 13 13
+ 44 GP F 17 U GT3 T 3 3 services other    home     mother 2 3 0 no  yes no  no  yes yes yes yes 4 2 2 2 3 5 10 11 11 11
+ 45 GP F 18 R GT3 T 2 2 other    other    home     mother 1 2 0 yes no  no  no  yes yes no  no  3 2 3 1 1 5  4 11 11 13
+ 46 GP F 18 U GT3 T 2 1 other    other    home     mother 1 2 0 no  yes no  no  yes yes yes yes 4 2 5 1 2 1  8 14 14 15
+ 47 GP M 18 U GT3 T 4 2 teacher  other    home     mother 1 2 0 no  yes no  yes yes yes yes yes 4 3 2 1 4 5  2 15 16 16
+ 48 GP F 18 U GT3 T 4 3 other    other    course   mother 1 3 0 no  yes no  yes yes yes yes yes 4 3 4 1 1 5  2 14 15 17
+ 49 GP M 17 U GT3 T 3 3 other    services reputati mother 1 1 0 no  no  no  yes no  yes yes no  4 3 5 3 5 5  0 17 18 17
+ 50 GP F 18 U GT3 T 3 2 other    services other    mother 1 3 0 no  no  no  no  yes yes yes yes 5 4 3 2 3 1  4 14 16 17
+ 51 GP F 18 U LE3 A 2 2 services other    reputati mother 2 2 0 no  yes no  no  yes yes yes no  4 1 4 1 3 4 10 14 17 17
+ 52 MS M 17 U GT3 T 1 1 other    other    home     mother 1 2 0 no  no  yes no  no  yes yes no  4 4 3 2 4 5  4  8  9  9
+ 53 MS F 15 R GT3 T 1 1 at_home  at_home  course   father 3 2 0 no  yes no  no  yes yes no  no  4 2 1 1 2 2  0 13 14 14
+ 54 MS F 16 R GT3 T 2 2 other    other    course   father 3 2 0 no  yes no  no  yes no  yes no  3 4 5 1 2 1  1  9 10 11
+ 55 MS F 19 U LE3 T 2 2 other    other    home     mother 1 3 0 no  no  no  no  yes yes yes yes 5 4 5 1 1 1  0 12 13 13
+ 56 MS M 17 U LE3 T 4 4 other    services home     mother 1 3 0 no  yes no  no  yes yes yes no  4 4 3 1 2 5  0 15 14 16
+ 57 MS F 17 U GT3 T 4 4 health   health   course   father 1 2 0 no  yes no  no  yes yes yes no  5 2 5 1 1 5  0 13 15 16
+ 58 MS M 18 R GT3 T 3 2 services other    course   mother 1 1 1 no  no  no  no  yes no  yes no  2 3 1 2 2 5  0  4  0  0
+ 59 MS F 17 U GT3 T 4 1 health   at_home  course   mother 1 1 0 no  yes no  no  yes yes no  yes 3 2 2 1 1 5  0  8 10  9
+ 60 MS F 18 U GT3 T 1 2 at_home  at_home  course   father 2 2 0 no  yes no  no  yes no  no  no  4 1 1 1 1 4  0 11 11 12
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     2
+
+                ----------------------------------------------------------------------------------------
+                |                            |                      Mjob                      |        |
+                |                            |------------------------------------------------|        |
+                |                            | at_home | health | other  | services | teacher |   N    |
+                |----------------------------+---------+--------+--------+----------+---------+--------|
+                |Medu                        |         |        |        |          |         |        |
+                |----------------------------|         |        |        |          |         |        |
+                |1                           |     6.00|       .|    6.00|         .|        .|   12.00|
+                |----------------------------+---------+--------+--------+----------+---------+--------|
+                |2                           |     3.00|       .|    6.00|      3.00|        .|   12.00|
+                |----------------------------+---------+--------+--------+----------+---------+--------|
+                |3                           |        .|    1.00|    5.00|      7.00|        .|   13.00|
+                |----------------------------+---------+--------+--------+----------+---------+--------|
+                |4                           |     2.00|    5.00|    4.00|      4.00|     8.00|   23.00|
+                ----------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                 Table of Fjob by Fedu
+
+                                 Fjob      Fedu
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                 at_home  |      3 |      3 |      0 |      0 |      6
+                                          |   5.00 |   5.00 |   0.00 |   0.00 |  10.00
+                                          |  50.00 |  50.00 |   0.00 |   0.00 |
+                                          |  25.00 |  18.75 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 health   |      0 |      1 |      3 |      3 |      7
+                                          |   0.00 |   1.67 |   5.00 |   5.00 |  11.67
+                                          |   0.00 |  14.29 |  42.86 |  42.86 |
+                                          |   0.00 |   6.25 |  20.00 |  17.65 |
+                                 ---------+--------+--------+--------+--------+
+                                 other    |      8 |      9 |      7 |      3 |     27
+                                          |  13.33 |  15.00 |  11.67 |   5.00 |  45.00
+                                          |  29.63 |  33.33 |  25.93 |  11.11 |
+                                          |  66.67 |  56.25 |  46.67 |  17.65 |
+                                 ---------+--------+--------+--------+--------+
+                                 services |      1 |      3 |      5 |      4 |     13
+                                          |   1.67 |   5.00 |   8.33 |   6.67 |  21.67
+                                          |   7.69 |  23.08 |  38.46 |  30.77 |
+                                          |   8.33 |  18.75 |  33.33 |  23.53 |
+                                 ---------+--------+--------+--------+--------+
+                                 teacher  |      0 |      0 |      0 |      7 |      7
+                                          |   0.00 |   0.00 |   0.00 |  11.67 |  11.67
+                                          |   0.00 |   0.00 |   0.00 | 100.00 |
+                                          |   0.00 |   0.00 |   0.00 |  41.18 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          12       16       15       17       60
+                                             20.00    26.67    25.00    28.33   100.00
+
+                                          Statistics for Table of Fjob by Fedu
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                    12     34.6018    0.0005
+                                 Likelihood Ratio Chi-Square   12     38.7809    0.0001
+                                 Mantel-Haenszel Chi-Square     1     11.8487    0.0006
+                                 Phi Coefficient                       0.7594
+                                 Contingency Coefficient               0.6048
+                                 Cramer's V                            0.4384
+
+            WARNING: 80% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 60
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     4
+
+                                                   The FREQ Procedure
+
+                                               Table of Fedu by studytime
+
+                                 Fedu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      0 |      2 |      0 |      0 |      2
+                                          |   0.00 |  12.50 |   0.00 |   0.00 |  12.50
+                                          |   0.00 | 100.00 |   0.00 |   0.00 |
+                                          |   0.00 |  18.18 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      1 |      3 |      0 |      0 |      4
+                                          |   6.25 |  18.75 |   0.00 |   0.00 |  25.00
+                                          |  25.00 |  75.00 |   0.00 |   0.00 |
+                                          |  33.33 |  27.27 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      1 |      2 |      0 |      1 |      4
+                                          |   6.25 |  12.50 |   0.00 |   6.25 |  25.00
+                                          |  25.00 |  50.00 |   0.00 |  25.00 |
+                                          |  33.33 |  18.18 |   0.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      1 |      4 |      1 |      0 |      6
+                                          |   6.25 |  25.00 |   6.25 |   0.00 |  37.50
+                                          |  16.67 |  66.67 |  16.67 |   0.00 |
+                                          |  33.33 |  36.36 | 100.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           3       11        1        1       16
+                                             18.75    68.75     6.25     6.25   100.00
+
+                                       Statistics for Table of Fedu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      5.7374    0.7659
+                                 Likelihood Ratio Chi-Square    9      6.1503    0.7248
+                                 Mantel-Haenszel Chi-Square     1      0.1056    0.7452
+                                 Phi Coefficient                       0.5988
+                                 Contingency Coefficient               0.5138
+                                 Cramer's V                            0.3457
+
+            WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 16
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     5
+
+                                                   The FREQ Procedure
+
+                                               Table of Medu by studytime
+
+                                 Medu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      0 |      4 |      0 |      0 |      4
+                                          |   0.00 |  25.00 |   0.00 |   0.00 |  25.00
+                                          |   0.00 | 100.00 |   0.00 |   0.00 |
+                                          |   0.00 |  36.36 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      0 |      3 |      0 |      0 |      3
+                                          |   0.00 |  18.75 |   0.00 |   0.00 |  18.75
+                                          |   0.00 | 100.00 |   0.00 |   0.00 |
+                                          |   0.00 |  27.27 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      1 |      1 |      1 |      1 |      4
+                                          |   6.25 |   6.25 |   6.25 |   6.25 |  25.00
+                                          |  25.00 |  25.00 |  25.00 |  25.00 |
+                                          |  33.33 |   9.09 | 100.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      2 |      3 |      0 |      0 |      5
+                                          |  12.50 |  18.75 |   0.00 |   0.00 |  31.25
+                                          |  40.00 |  60.00 |   0.00 |   0.00 |
+                                          |  66.67 |  27.27 |   0.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total           3       11        1        1       16
+                                             18.75    68.75     6.25     6.25   100.00
+
+                                       Statistics for Table of Medu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9     10.7636    0.2923
+                                 Likelihood Ratio Chi-Square    9     11.5570    0.2395
+                                 Mantel-Haenszel Chi-Square     1      0.3448    0.5571
+                                 Phi Coefficient                       0.8202
+                                 Contingency Coefficient               0.6342
+                                 Cramer's V                            0.4735
+
+            WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 16
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     6
+
+                                                   The FREQ Procedure
+
+                                               Table of Medu by studytime
+
+                                 Medu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      3 |      3 |      1 |      0 |      7
+                                          |   6.98 |   6.98 |   2.33 |   0.00 |  16.28
+                                          |  42.86 |  42.86 |  14.29 |   0.00 |
+                                          |  21.43 |  15.79 |  11.11 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      3 |      4 |      2 |      0 |      9
+                                          |   6.98 |   9.30 |   4.65 |   0.00 |  20.93
+                                          |  33.33 |  44.44 |  22.22 |   0.00 |
+                                          |  21.43 |  21.05 |  22.22 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      3 |      3 |      2 |      1 |      9
+                                          |   6.98 |   6.98 |   4.65 |   2.33 |  20.93
+                                          |  33.33 |  33.33 |  22.22 |  11.11 |
+                                          |  21.43 |  15.79 |  22.22 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      5 |      9 |      4 |      0 |     18
+                                          |  11.63 |  20.93 |   9.30 |   0.00 |  41.86
+                                          |  27.78 |  50.00 |  22.22 |   0.00 |
+                                          |  35.71 |  47.37 |  44.44 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          14       19        9        1       43
+                                             32.56    44.19    20.93     2.33   100.00
+
+                                       Statistics for Table of Medu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      4.6924    0.8603
+                                 Likelihood Ratio Chi-Square    9      4.0633    0.9072
+                                 Mantel-Haenszel Chi-Square     1      0.3840    0.5354
+                                 Phi Coefficient                       0.3303
+                                 Contingency Coefficient               0.3137
+                                 Cramer's V                            0.1907
+
+            WARNING: 88% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 43
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     7
+
+                                                   The FREQ Procedure
+
+                                               Table of Fedu by studytime
+
+                                 Fedu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      5 |      4 |      1 |      0 |     10
+                                          |  11.63 |   9.30 |   2.33 |   0.00 |  23.26
+                                          |  50.00 |  40.00 |  10.00 |   0.00 |
+                                          |  35.71 |  21.05 |  11.11 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      4 |      4 |      3 |      0 |     11
+                                          |   9.30 |   9.30 |   6.98 |   0.00 |  25.58
+                                          |  36.36 |  36.36 |  27.27 |   0.00 |
+                                          |  28.57 |  21.05 |  33.33 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      2 |      5 |      3 |      1 |     11
+                                          |   4.65 |  11.63 |   6.98 |   2.33 |  25.58
+                                          |  18.18 |  45.45 |  27.27 |   9.09 |
+                                          |  14.29 |  26.32 |  33.33 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      3 |      6 |      2 |      0 |     11
+                                          |   6.98 |  13.95 |   4.65 |   0.00 |  25.58
+                                          |  27.27 |  54.55 |  18.18 |   0.00 |
+                                          |  21.43 |  31.58 |  22.22 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          14       19        9        1       43
+                                             32.56    44.19    20.93     2.33   100.00
+
+                                       Statistics for Table of Fedu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      6.1816    0.7216
+                                 Likelihood Ratio Chi-Square    9      6.0992    0.7299
+                                 Mantel-Haenszel Chi-Square     1      1.2977    0.2546
+                                 Phi Coefficient                       0.3792
+                                 Contingency Coefficient               0.3545
+                                 Cramer's V                            0.2189
+
+            WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 43
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     8
+
+                                                   The FREQ Procedure
+
+                                               Table of Medu by studytime
+
+                                               Medu      studytime
+
+                                               Frequency|
+                                               Percent  |
+                                               Row Pct  |
+                                               Col Pct  |       2|  Total
+                                               ---------+--------+
+                                                      1 |      1 |      1
+                                                        | 100.00 | 100.00
+                                                        | 100.00 |
+                                                        | 100.00 |
+                                               ---------+--------+
+                                               Total           1        1
+                                                          100.00   100.00
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026     9
+
+                                                   The FREQ Procedure
+
+                                               Table of Fedu by studytime
+
+                                               Fedu      studytime
+
+                                               Frequency|
+                                               Percent  |
+                                               Row Pct  |
+                                               Col Pct  |       2|  Total
+                                               ---------+--------+
+                                                      2 |      1 |      1
+                                                        | 100.00 | 100.00
+                                                        | 100.00 |
+                                                        | 100.00 |
+                                               ---------+--------+
+                                               Total           1        1
+                                                          100.00   100.00
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026    10
+
+                                                   The FREQ Procedure
+
+                                               Table of Medu by studytime
+
+                                 Medu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      3 |      8 |      1 |      0 |     12
+                                          |   5.00 |  13.33 |   1.67 |   0.00 |  20.00
+                                          |  25.00 |  66.67 |   8.33 |   0.00 |
+                                          |  17.65 |  25.81 |  10.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      3 |      7 |      2 |      0 |     12
+                                          |   5.00 |  11.67 |   3.33 |   0.00 |  20.00
+                                          |  25.00 |  58.33 |  16.67 |   0.00 |
+                                          |  17.65 |  22.58 |  20.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      4 |      4 |      3 |      2 |     13
+                                          |   6.67 |   6.67 |   5.00 |   3.33 |  21.67
+                                          |  30.77 |  30.77 |  23.08 |  15.38 |
+                                          |  23.53 |  12.90 |  30.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      7 |     12 |      4 |      0 |     23
+                                          |  11.67 |  20.00 |   6.67 |   0.00 |  38.33
+                                          |  30.43 |  52.17 |  17.39 |   0.00 |
+                                          |  41.18 |  38.71 |  40.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          17       31       10        2       60
+                                             28.33    51.67    16.67     3.33   100.00
+
+                                       Statistics for Table of Medu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      9.9415    0.3552
+                                 Likelihood Ratio Chi-Square    9      9.0492    0.4327
+                                 Mantel-Haenszel Chi-Square     1      0.0385    0.8445
+                                 Phi Coefficient                       0.4071
+                                 Contingency Coefficient               0.3770
+                                 Cramer's V                            0.2350
+
+            WARNING: 69% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 60
+
+
+                                                   The Jenner System               03:21 Monday, November 30, 2026    11
+
+                                                   The FREQ Procedure
+
+                                               Table of Fedu by studytime
+
+                                 Fedu      studytime
+
+                                 Frequency|
+                                 Percent  |
+                                 Row Pct  |
+                                 Col Pct  |       1|       2|       3|       4|  Total
+                                 ---------+--------+--------+--------+--------+
+                                        1 |      5 |      6 |      1 |      0 |     12
+                                          |   8.33 |  10.00 |   1.67 |   0.00 |  20.00
+                                          |  41.67 |  50.00 |   8.33 |   0.00 |
+                                          |  29.41 |  19.35 |  10.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        2 |      5 |      8 |      3 |      0 |     16
+                                          |   8.33 |  13.33 |   5.00 |   0.00 |  26.67
+                                          |  31.25 |  50.00 |  18.75 |   0.00 |
+                                          |  29.41 |  25.81 |  30.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        3 |      3 |      7 |      3 |      2 |     15
+                                          |   5.00 |  11.67 |   5.00 |   3.33 |  25.00
+                                          |  20.00 |  46.67 |  20.00 |  13.33 |
+                                          |  17.65 |  22.58 |  30.00 | 100.00 |
+                                 ---------+--------+--------+--------+--------+
+                                        4 |      4 |     10 |      3 |      0 |     17
+                                          |   6.67 |  16.67 |   5.00 |   0.00 |  28.33
+                                          |  23.53 |  58.82 |  17.65 |   0.00 |
+                                          |  23.53 |  32.26 |  30.00 |   0.00 |
+                                 ---------+--------+--------+--------+--------+
+                                 Total          17       31       10        2       60
+                                             28.33    51.67    16.67     3.33   100.00
+
+                                       Statistics for Table of Fedu by studytime
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     9      8.2147    0.5127
+                                 Likelihood Ratio Chi-Square    9      7.8143    0.5530
+                                 Mantel-Haenszel Chi-Square     1      1.4453    0.2293
+                                 Phi Coefficient                       0.3700
+                                 Contingency Coefficient               0.3470
+                                 Cramer's V                            0.2136
+
+            WARNING: 75% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 60
+

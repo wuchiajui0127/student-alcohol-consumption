@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_job_edu_freq_chisq",
+  "source_file": "project.sas",
+  "source_lines": "7-60",
+  "source_blob_sha": "352bab16038ce6c8b2d48d7d6c2a498a8916b673",
+  "source_commit": "7034f5cfaff73acbdf3e0dae039c37b09f755afa",
+  "notes": "Lines 7-60 of project.sas copied unchanged (tabulate of job/education, chi-square FREQ by guardian). autoexec.sas supplies 30 sample rows each of student-mat.csv and student-por.csv as studentmath/studentpor, plus the script's own set-step that builds student."
+}
